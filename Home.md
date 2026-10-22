@@ -2,7 +2,7 @@ Welcome to the VCF-9.1-HCI-Mesh-Compute-Cluster-Deployed-to-a-Stretched-vSAN-Clu
 
 # VCF 9.1 Single-Site Compute Cluster Deployment Toolkit Wiki
 
-This wiki is the detailed operational companion to `README.md` for `VCF91-SingleSiteCompute-Deployment-v3.5.9-complete.ps1`.
+This wiki is the detailed operational companion to `README.md` for `VCF-9.1-HCI-Mesh-Compute-Cluster-Deployed-to-a-Stretched-vSAN-Cluster.ps1`.
 
 ## Contents
 
